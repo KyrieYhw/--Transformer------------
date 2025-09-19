@@ -1,0 +1,31 @@
+{
+  "name": "water_level_frontend",
+  "version": "1.0.0",
+  "description": "钱塘江流域水位预测系统前端",
+  "main": "src/main.js",
+  "scripts": {
+  "dev": "vite",
+  "build": "vite build",
+  "preview": "vite preview"
+},
+  "keywords": [
+    "water-level",
+    "prediction",
+    "vue"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "echarts": "^5.4.3",
+    "element-plus": "^2.4.0",
+    "leaflet": "^1.9.4",
+    "vue": "^3.3.4",
+    "vue-router": "^4.2.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.4.0",
+    "sass": "^1.69.0",
+    "vite": "^4.4.11"
+  }
+}

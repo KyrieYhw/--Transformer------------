@@ -1,0 +1,52 @@
+{
+    "current": {
+        "humidity": "85%",
+        "wind_direction": "北风",
+        "wind_level": "2级",
+        "air_quality": "17",
+        "air_pressure": "1011",
+        "updateat": "10:30",
+        "cur_weather": "阴",
+        "temperature": "26.7 ℃",
+        "render_temp": "26 ℃",
+        "weather": "小雨",
+        "dcode": "d07",
+        "ncode": "d07",
+        "high": "29 ℃",
+        "low": "24 ℃",
+        "code": "d02",
+        "unsuited": "开市.交易.搬家.远行",
+        "suited": "解除,坏垣,馀事勿取",
+        "lunar": "七月廿七",
+        "shizhai": ""
+    },
+    "forcast": [
+        {
+            "date": "九月19日",
+            "weekday": "星期五",
+            "high": "32",
+            "low": "24",
+            "dcode": "d07",
+            "ncode": "n07",
+            "weather": "小雨"
+        },
+        {
+            "date": "九月20日",
+            "weekday": "星期六",
+            "high": "26",
+            "low": "21",
+            "dcode": "d07",
+            "ncode": "n07",
+            "weather": "小雨"
+        },
+        {
+            "date": "九月21日",
+            "weekday": "星期日",
+            "high": "26",
+            "low": "22",
+            "dcode": "d01",
+            "ncode": "n01",
+            "weather": "多云"
+        }
+    ]
+}
