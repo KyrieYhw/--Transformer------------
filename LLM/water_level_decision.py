@@ -424,7 +424,7 @@ def main():
     visualize_water_level_prediction(water_level_df, 'f:/桌面/Projects/water_level_prediction.png')
     
     # 6. 初始化Qwen API客户端
-    api_key = "sk-d623078749ec42c5bb90b501459ec38a"  # 实际API密钥
+    api_key = ""  # 实际API密钥
     qwen_api = AliyunQwenAPI(api_key=api_key)
     
     # 7. 集成分析并生成报告
