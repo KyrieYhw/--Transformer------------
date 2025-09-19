@@ -2,10 +2,10 @@ class AliyunQwenAPI:
     def __init__(self, api_key=None):
         """
         初始化阿里云百炼API客户端。
-        :param api_key: sk-d623078749ec42c5bb90b501459ec38a  。如果未提供，将尝试从环境变量 DASHSCOPE_API_KEY 读取。
+        :param api_key:   。如果未提供，将尝试从环境变量 DASHSCOPE_API_KEY 读取。
         """
         # 您的API Key可以在这里找到: https://dashscope.console.aliyun.com/apiKey
-        resolved_api_key = api_key or os.getenv("sk-d623078749ec42c5bb90b501459ec38a")
+        resolved_api_key = api_key or os.getenv("api_key")
         if not resolved_api_key:
             raise ValueError("未提供DashScope API Key。请通过参数或环境变量 DASHSCOPE_API_KEY 设置。")
         
